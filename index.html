@@ -4,33 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b14">
-  <title>NEXORA HOST</title>
+  <title>NEXORA HOST | لوحة التحكم</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA <b>HOST</b></span></a>
-    <span class="status"><i></i> منصة تجريبية</span>
+    <div class="top-actions"><span class="demo-pill"><i></i> وضع المعاينة</span><div class="avatar">N</div></div>
   </header>
   <main class="shell">
-    <section class="hero">
-      <div class="eyebrow">DISCORD BOT CONTROL CENTER</div>
-      <h1>إدِر بوتاتك، <span>بكل سهولة.</span></h1>
-      <p>لوحة تحكم موحّدة لمتابعة مشاريع Discord وإدارة إعداداتها.</p>
-      <a class="primary" href="#bots">استكشف لوحة التحكم <span>←</span></a>
+    <section class="welcome">
+      <div><div class="eyebrow">WORKSPACE OVERVIEW</div><h1>لوحة التحكم</h1><p>مرحبًا بك في مساحة عمل NEXORA HOST.</p></div>
+      <button id="addBot" class="primary">＋ إضافة بوت جديد</button>
     </section>
-    <section class="stats" aria-label="ملخص المنصة">
-      <article class="stat"><small>البوتات</small><strong>0</strong><span>لم تتم إضافة بوتات</span></article>
-      <article class="stat"><small>البوتات النشطة</small><strong>0</strong><span>بانتظار ربط خادم التشغيل</span></article>
-      <article class="stat"><small>حالة المنصة</small><strong class="pending">تجريبية</strong><span>واجهة أولية قيد التطوير</span></article>
+    <section class="stats" aria-label="إحصائيات الحساب">
+      <article class="stat"><div class="stat-top"><small>إجمالي البوتات</small><span class="stat-icon">⌘</span></div><strong>0</strong><span>لا توجد مشاريع مضافة</span></article>
+      <article class="stat"><div class="stat-top"><small>البوتات قيد التشغيل</small><span class="stat-icon">◉</span></div><strong>0</strong><span>بانتظار ربط خادم التشغيل</span></article>
+      <article class="stat"><div class="stat-top"><small>استهلاك الموارد</small><span class="stat-icon">▤</span></div><strong>—</strong><span>سيظهر بعد تفعيل الاستضافة</span></article>
     </section>
-    <section id="bots" class="panel">
-      <div class="panel-head"><div><div class="eyebrow">YOUR WORKSPACE</div><h2>مشاريعي</h2></div><button id="addBot" class="outline">＋ إضافة بوت</button></div>
-      <div class="empty"><div class="empty-icon">⌘</div><h3>مساحة العمل جاهزة</h3><p>واجهة NEXORA HOST الأولية جاهزة. ربط GitHub وتشغيل البوتات سيضافان في المرحلة التالية.</p></div>
+    <section class="panel projects" id="bots">
+      <div class="panel-head"><div><div class="eyebrow">YOUR APPLICATIONS</div><h2>البوتات والمشاريع</h2><p>تابع مشاريعك من مكان واحد.</p></div><span class="count">0 مشروع</span></div>
+      <div class="empty"><div class="empty-icon">⌘</div><h3>ما عندك بوتات مضافة حتى الآن</h3><p>ابدأ بإضافة مشروعك. ربط Discord وتشغيل البوتات الفعلي يحتاج إلى خادم خلفي آمن، وسيتم بناؤه في مرحلة مستقلة.</p><button id="addBotEmpty" class="outline">＋ إضافة أول بوت</button></div>
     </section>
-    <footer>© 2026 NEXORA HOST <span>Built for Discord communities</span></footer>
+    <section class="lower-grid">
+      <article class="panel info-panel"><div class="eyebrow">PLATFORM STATUS</div><h2>حالة المنصة</h2><div class="status-line"><span class="status-dot"></span><b>الواجهة متاحة</b><span class="tag">Frontend</span></div><p>هذه لوحة تجريبية منشورة على GitHub Pages. لا توجد خدمة تشغيل بوتات متصلة حاليًا.</p></article>
+      <article class="panel info-panel"><div class="eyebrow">NEXT STEP</div><h2>الخطوة القادمة</h2><p>بناء خادم خلفي لتسجيل الدخول الآمن عبر Discord، ثم إدارة مشاريع البوتات وتشغيلها ضمن حدود موارد واضحة.</p><span class="soon">قيد التخطيط</span></article>
+    </section>
+    <footer>© 2026 NEXORA HOST <span>مساحة إدارة مشاريع Discord</span></footer>
   </main>
-  <dialog id="notice"><div class="dialog-icon">i</div><h3>ميزة قيد التطوير</h3><p>هذه نسخة واجهة تجريبية فقط. لم يتم ربط خادم تشغيل بعد، لذلك لن يتم تشغيل أي بوت من هذه الصفحة حاليًا.</p><button id="closeNotice" class="primary">حسنًا</button></dialog>
+  <dialog id="notice"><div class="dialog-icon">ⓘ</div><h3>إضافة البوت غير مفعّلة بعد</h3><p>هذه واجهة لوحة التحكم فقط. لم نربط تسجيل الدخول أو خادم تشغيل البوتات بعد، لذلك لا تدخل رمز البوت أو أي كلمة سر هنا.</p><button id="closeNotice" class="primary">فهمت</button></dialog>
   <script src="app.js"></script>
 </body>
 </html>
