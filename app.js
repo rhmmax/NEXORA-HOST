@@ -1,3 +1,5 @@
 const notice = document.getElementById("notice");
-document.getElementById("addBot").addEventListener("click", () => notice.showModal());
+function showNotice(){ notice.showModal(); }
+document.getElementById("addBot").addEventListener("click", showNotice);
+document.getElementById("addBotEmpty").addEventListener("click", showNotice);
 document.getElementById("closeNotice").addEventListener("click", () => notice.close());
